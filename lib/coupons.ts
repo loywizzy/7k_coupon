@@ -1,0 +1,31 @@
+export const COUPONS = [
+    "SUNWUKONGNO1",
+    "SKRE2025GIFT",
+    "SENAGIFT2025",
+    "BRANZEBRANSEL",
+    "HALFGOODHALFEVIL",
+    "LETSGO7K",
+    "GRACEOFCHAOS",
+    "100MILLIONHEARTS",
+    "7S7E7V7E7N7",
+    "POOKIFIVEKINDS",
+    "GOLDENKINGPEPE",
+    "77EVENT77",
+    "HAPPYNEWYEAR2026",
+    "KEYKEYKEY",
+    "SENAHAJASENA",
+    "SENA77MEMORY",
+    "SENASTARCRYSTAL",
+    "CHAOSESSENCE",
+    "OBLIVION",
+    "TARGETWISH",
+    "DELLONSVSKRIS",
+    "DANCINGPOOKI",
+    "kylevsteo1016",
+    "HSENAFEST",
+    "HSENAFIRST",
+    "HSENAFGIFT"
+];
+
+// วันที่อัพเดทโค้ดล่าสุด (January 9, 2026)
+export const LAST_UPDATE = "2026-01-09";
